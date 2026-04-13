@@ -9,7 +9,6 @@ import {
   Settings,
   FileText,
   BookOpen,
-  ChevronRight,
   BarChart3,
   FlaskConical,
   Plug,
@@ -110,7 +109,8 @@ export function Sidebar() {
       </div>
 
       {/* Footer */}
-      <div className="px-4 py-4 border-t border-slate-800">
+      <div className="px-4 py-4 border-t border-slate-800 space-y-1">
+        <p className="text-xs text-slate-500 text-center font-medium">Built by Jaden Van</p>
         <p className="text-xs text-slate-600 text-center">Powered by Claude</p>
       </div>
     </aside>
