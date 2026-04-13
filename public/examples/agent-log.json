@@ -1,0 +1,54 @@
+[
+  {
+    "agent": "fact_organizer",
+    "status": "started",
+    "message": "Organizing case facts from intake data...",
+    "timestamp": "2024-01-20T10:00:00.000Z"
+  },
+  {
+    "agent": "fact_organizer",
+    "status": "complete",
+    "message": "Facts organized into 4 sections: procedural history (3 facts), factual background (5 facts), defendant background (7 facts), legal elements (4 facts).",
+    "elapsed_ms": 4200,
+    "timestamp": "2024-01-20T10:00:04.200Z"
+  },
+  {
+    "agent": "research_agent",
+    "status": "started",
+    "message": "Researching PC 1001.36 statute and supporting case law...",
+    "timestamp": "2024-01-20T10:00:04.200Z"
+  },
+  {
+    "agent": "research_agent",
+    "status": "complete",
+    "message": "Found 4 supporting cases: People v. Frahs (2020) 9 Cal.5th 618, People v. Moine (2021) 62 Cal.App.5th 440, People v. Harlow (2024) 113 Cal.App.5th 486, People v. Abdallah (2022) 81 Cal.App.5th 748.",
+    "elapsed_ms": 8700,
+    "timestamp": "2024-01-20T10:00:12.900Z"
+  },
+  {
+    "agent": "drafting_agent",
+    "status": "started",
+    "message": "Drafting Motion for Mental Health Diversion (PC 1001.36)...",
+    "timestamp": "2024-01-20T10:00:12.900Z"
+  },
+  {
+    "agent": "drafting_agent",
+    "status": "complete",
+    "message": "Draft complete — 6 sections generated (approximately 2,450 words).",
+    "elapsed_ms": 22400,
+    "timestamp": "2024-01-20T10:00:35.300Z"
+  },
+  {
+    "agent": "citation_verifier",
+    "status": "started",
+    "message": "Verifying 5 citations against CourtListener database...",
+    "timestamp": "2024-01-20T10:00:35.300Z"
+  },
+  {
+    "agent": "citation_verifier",
+    "status": "complete",
+    "message": "Verified 4/5 citations. 1 citation requires manual review (holding check recommended).",
+    "elapsed_ms": 6100,
+    "timestamp": "2024-01-20T10:00:41.400Z"
+  }
+]

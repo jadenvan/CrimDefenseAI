@@ -1,0 +1,64 @@
+[
+  {
+    "id": "disc-001",
+    "case_id": "example-001",
+    "file_name": "LAPD_Arrest_Report_24-112847.pdf",
+    "file_url": null,
+    "category": "police_report",
+    "subcategory": "arrest_report",
+    "ai_summary": "LAPD arrest report documenting the arrest of Marcus Rivera on November 15, 2023, at 4521 Topanga Canyon Blvd, Woodland Hills. Officers responded to an anonymous tip and conducted a search of a detached garage, locating approximately 2.1 pounds of cannabis plants. Report authored by Officer J. Hernandez, Badge #4421.",
+    "source": "upload",
+    "confidence": 0.97,
+    "created_at": "2024-01-16T10:00:00Z"
+  },
+  {
+    "id": "disc-002",
+    "case_id": "example-001",
+    "file_name": "Search_Warrant_24SW08841.pdf",
+    "file_url": null,
+    "category": "search_warrant",
+    "subcategory": "warrant_and_affidavit",
+    "ai_summary": "Search warrant issued by the Honorable Judge P. Whitmore on November 14, 2023, authorizing a search of 4521 Topanga Canyon Blvd, Woodland Hills, for evidence of cannabis cultivation in violation of Health and Safety Code section 11358. The supporting affidavit references an anonymous tip and a drive-by observation by Officer Hernandez.",
+    "source": "upload",
+    "confidence": 0.99,
+    "created_at": "2024-01-16T10:05:00Z"
+  },
+  {
+    "id": "disc-003",
+    "case_id": "example-001",
+    "file_name": "Evidence_Photos_11-15-2023.zip",
+    "file_url": null,
+    "category": "photos_evidence",
+    "subcategory": "crime_scene_photos",
+    "ai_summary": "Collection of 23 crime scene photographs depicting the interior of the detached garage at 4521 Topanga Canyon Blvd. Photos show grow lights, cannabis plants in varying stages of growth, and associated cultivation equipment. Photographs taken by LAPD Crime Scene Investigation Unit on November 15, 2023.",
+    "source": "upload",
+    "confidence": 0.94,
+    "created_at": "2024-01-16T10:12:00Z"
+  },
+  {
+    "id": "disc-004",
+    "case_id": "example-001",
+    "file_name": "Dr_Patel_Psychiatric_Evaluation.pdf",
+    "file_url": null,
+    "category": "expert_reports",
+    "subcategory": "psychiatric_evaluation",
+    "ai_summary": "Psychiatric evaluation of Marcus Rivera conducted by Dr. Anita Patel, M.D. (Board Certified Psychiatrist) on January 8, 2024. Dr. Patel diagnoses Mr. Rivera with Adjustment Disorder with Depressed Mood (DSM-5: 309.0 / ICD-10: F43.21), causally related to the death of his mother in March 2023. The report includes functional assessment, treatment history, and a recommendation for outpatient mental health diversion under PC 1001.36.",
+    "source": "gmail",
+    "gmail_message_id": "msg-18c4a1b2",
+    "confidence": 0.98,
+    "created_at": "2024-01-17T14:22:00Z"
+  },
+  {
+    "id": "disc-005",
+    "case_id": "example-001",
+    "file_name": "Tarzana_Treatment_Enrollment_Verification.pdf",
+    "file_url": null,
+    "category": "medical_records",
+    "subcategory": "treatment_program_enrollment",
+    "ai_summary": "Letter from Tarzana Treatment Centers confirming that Marcus Rivera has enrolled in the outpatient mental health and substance abuse treatment program beginning January 12, 2024. The letter specifies weekly individual therapy sessions, bi-weekly group therapy, and monthly psychiatric medication management. Signed by Program Director R. Santos, LCSW.",
+    "source": "gmail",
+    "gmail_message_id": "msg-18c4a2f9",
+    "confidence": 0.96,
+    "created_at": "2024-01-17T14:30:00Z"
+  }
+]

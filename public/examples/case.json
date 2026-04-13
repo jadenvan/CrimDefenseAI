@@ -1,0 +1,12 @@
+{
+  "id": "example-001",
+  "defendant_name": "Marcus Rivera",
+  "case_number": "24VWCF00412-01",
+  "charges": ["PC 11358", "HS 11359"],
+  "county": "Los Angeles",
+  "courthouse": "Van Nuys Courthouse West",
+  "department": "112",
+  "notes": "Defendant is a 34-year-old father of two diagnosed with Adjustment Disorder with Depressed Mood following the death of his mother in 2023.",
+  "created_at": "2024-01-15T09:00:00Z",
+  "updated_at": "2024-01-15T09:00:00Z"
+}

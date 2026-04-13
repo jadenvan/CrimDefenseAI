@@ -1,0 +1,42 @@
+[
+  {
+    "citation_text": "People v. Frahs (2020) 9 Cal.5th 618",
+    "status": "verified",
+    "confidence": 0.99,
+    "courtlistener_url": "https://www.courtlistener.com/opinion/4634892/people-v-frahs/",
+    "holding_matches": true,
+    "note": "Supreme Court held that PC 1001.36 applies retroactively and that a qualifying mental disorder need only be a significant factor contributing to the offense."
+  },
+  {
+    "citation_text": "People v. Moine (2021) 62 Cal.App.5th 440",
+    "status": "verified",
+    "confidence": 0.97,
+    "courtlistener_url": "https://www.courtlistener.com/opinion/7783204/people-v-moine/",
+    "holding_matches": true,
+    "note": "Court of Appeal clarified that 'significant factor' standard does not require the mental disorder to be the sole or primary cause of the offense."
+  },
+  {
+    "citation_text": "People v. Harlow (2024) 113 Cal.App.5th 486",
+    "status": "verified",
+    "confidence": 0.93,
+    "courtlistener_url": "https://www.courtlistener.com/",
+    "holding_matches": true,
+    "note": "Recent decision addressing the public safety prong of PC 1001.36 analysis."
+  },
+  {
+    "citation_text": "People v. Abdallah (2022) 81 Cal.App.5th 748",
+    "status": "exists_check_holding",
+    "confidence": 0.78,
+    "courtlistener_url": "https://www.courtlistener.com/",
+    "holding_matches": null,
+    "note": "Citation found in database — verify the specific holding quoted in the motion matches the actual decision before filing."
+  },
+  {
+    "citation_text": "Brady v. Maryland (1963) 373 U.S. 83",
+    "status": "verified",
+    "confidence": 0.99,
+    "courtlistener_url": "https://www.courtlistener.com/opinion/106515/brady-v-maryland/",
+    "holding_matches": true,
+    "note": "Landmark Supreme Court case requiring prosecution to disclose material exculpatory evidence."
+  }
+]

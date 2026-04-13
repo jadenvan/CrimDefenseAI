@@ -1,0 +1,22 @@
+{
+  "defendant_name": "Marcus Rivera",
+  "case_number": "24VWCF00412-01",
+  "charges": ["PC 11358", "HS 11359"],
+  "hearing_date": "2024-03-15",
+  "hearing_time": "8:30 AM",
+  "department": "112",
+  "diagnosis": "Adjustment Disorder with Depressed Mood, 309.0 (F43.21)",
+  "diagnosing_doctor": "Dr. Anita Patel",
+  "doctor_credentials": "M.D., Board Certified Psychiatrist",
+  "eval_date": "2024-01-08",
+  "how_disorder_contributed": "Mr. Rivera began cultivating cannabis following the traumatic loss of his mother in March 2023. His Adjustment Disorder, characterized by persistent depressed mood and inability to cope with daily stressors, directly contributed to his engagement in this offense as a misguided coping mechanism and an attempt to supplement income lost due to his deteriorating mental health affecting his work performance.",
+  "life_stressors": "Death of mother (March 2023), financial strain, two dependent children, reduced work capacity due to depression",
+  "proposed_treatment": "Individual therapy (weekly), grief counseling, and case management through Tarzana Treatment Centers",
+  "treatment_provider": "Tarzana Treatment Centers, Van Nuys",
+  "criminal_history": "No prior felony convictions. One prior misdemeanor (2015) — resolved.",
+  "family_situation": "Married with two children (ages 4 and 7). Primary financial provider. Wife employed part-time.",
+  "employment": "Self-employed landscaper, 8 years. Business significantly impacted by defendant's depressive episode.",
+  "exhibits": ["Exhibit A — Psychiatric Evaluation (Dr. Patel)", "Exhibit B — Proof of Enrollment, Tarzana Treatment Centers"],
+  "dda_name": "Deputy District Attorney R. Hoffman",
+  "dda_email": "rhoffman@da.lacounty.gov"
+}

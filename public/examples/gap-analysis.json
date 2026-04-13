@@ -1,0 +1,5 @@
+{
+  "have": ["police_report", "search_warrant", "photos_evidence", "expert_reports", "medical_records"],
+  "missing_critical": ["lab_results", "charging_documents"],
+  "missing_recommended": ["phone_records", "financial_records", "surveillance"]
+}
